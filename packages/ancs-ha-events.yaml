@@ -39,7 +39,7 @@ substitutions:
 external_components:
   - source:
       type: git
-      url: https://github.com/wonderslug/esphome-ancs
+      url: https://github.com/dbparker/esphome-ancs
       ref: "${ancs_ref}"
     components: [ancs]
 
